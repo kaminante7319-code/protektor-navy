@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - 
+    
       - name: Extraer proyecto
         run: |
           unzip -o Navidad_Catolica_GitHub_Compilacion.zip -d proyecto
