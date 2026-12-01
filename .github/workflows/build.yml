@@ -16,7 +16,7 @@ jobs:
         run: |
           unzip -o Navidad_Catolica_GitHub_Compilacion.zip -d proyecto
           mkdir -p proyecto/app/src/main/assets
-          cp proyecto/app/app/src/main/assets/navidad.mp4 proyecto/app/src/main/assets/navidad.mp4
+cp proyecto/app/app/src/main/assets/navidad.mp4 proyecto/app/src/main/assets/navidad.mp4/app/src/main/assets/navidad.mp4
 
       - name: Configurar Java
         uses: actions/setup-java@v4
